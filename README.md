@@ -11,7 +11,7 @@ Passionate about Cloud Computing, AWS, Linux, and DevOps. I enjoy building real-
 ## 🚀 About Me
 
 - ☁️ Aspiring Cloud & DevOps Engineer
-- 🎓 B.Sc. Computer Science Graduate
+- 🎓 Aspiring B.Sc. Computer Science
 - 🌱 Currently learning **AWS, Linux, Docker, Git, GitHub, Jenkins, and DevOps**
 - 💻 Skilled in **AWS, Linux, Docker, Git, GitHub, Bash, MySQL, HTML, CSS, JavaScript, and PHP**
 - 🚀 Interested in **Cloud Computing, DevOps, Automation, and Cloud Infrastructure**
