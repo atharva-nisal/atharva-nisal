@@ -32,6 +32,14 @@ Passionate about Cloud Computing, AWS, Linux, and DevOps. I enjoy building real-
 
 ## 📌 Featured Projects
 
+### 🎓  Student Attendance and Performance Management System
+
+- Engineered a full-stack web application to automate student attendance logging and grade tracking.
+- Developed using HTML, CSS, JavaScript, PHP, and MySQL for responsive design and reliable data storage.
+- Implemented role-based login, real-time performance analytics, and a centralized admin dashboard.
+
+---
+
 ### 🚗 ParkEase – Smart Parking Management System
 
 - Developed a web-based parking slot booking system.
