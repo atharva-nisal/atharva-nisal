@@ -18,7 +18,7 @@ Passionate about Cloud Computing, AWS, Linux, and DevOps. I enjoy building real-
 - 📍 Pune, Maharashtra, India
 - 💼 LinkedIn: **https://www.linkedin.com/in/atharva-nisal-77072a278?utm_source=share_via&utm_content=profile&utm_medium=member_android**
 - 💻 GitHub: **https://github.com/atharva-nisal**
-- 📧 Email: **nisalatharva2222@gmail.com**
+- 📧 Email: **nisalatharva3333@gmail.com**
 
 ---
 
