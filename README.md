@@ -99,7 +99,7 @@ https://www.linkedin.com/in/atharva-nisal-77072a278?utm_source=share_via&utm_con
 https://github.com/atharva-nisal
 
 📧 **Email**  
-nisalatharva2222@gmail.com
+nisalatharva3333@gmail.com
 
 ---
 
